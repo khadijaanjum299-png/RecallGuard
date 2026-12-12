@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Environment
+.env
+backend/.env
+frontend/.env
+
+# Storage & generated runtime data
+backend/storage/evidence/*
+!backend/storage/evidence/.gitkeep
+backend/storage/derived/*
+!backend/storage/derived/.gitkeep
+backend/storage/reports/*
+!backend/storage/reports/.gitkeep
+
+# Node
+frontend/node_modules/
+frontend/dist/
